@@ -105,4 +105,16 @@ pip install Flask
 from flask import Flask
 app = Flask(__name__)
 @app.route('/')
+def hello_world()
+return 'Hello World!'
+if __name__ == '__main__':
+app.run(debug=True)
 
+Ниже показано, что делает каждая часть кода
+from flask import Flask - импортирует класс Flask
+app = Flask(__name__) создает экземпляр класса Flask
+@app.route('/') - это декоратор, который указывает Flask, какой URL должен вызывать функцию.
+
+Примечание переводчика
+
+Декоратор в Python - это инструмент, который позволяет модифицировать поведение 
